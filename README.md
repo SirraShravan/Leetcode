@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/SirraShravan/Leetcode/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SirraShravan/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/SirraShravan/Leetcode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3766-minimum-operations-to-make-binary-palindrome](https://github.com/SirraShravan/Leetcode/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 | [3838-weighted-word-mapping](https://github.com/SirraShravan/Leetcode/tree/master/3838-weighted-word-mapping) |
 | [3875-construct-uniform-parity-array-i](https://github.com/SirraShravan/Leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/SirraShravan/Leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/SirraShravan/Leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2540-minimum-common-value](https://github.com/SirraShravan/Leetcode/tree/master/2540-minimum-common-value) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/SirraShravan/Leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
+| [3766-minimum-operations-to-make-binary-palindrome](https://github.com/SirraShravan/Leetcode/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 ## Sorting
 |  |
 | ------- |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/SirraShravan/Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/SirraShravan/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/SirraShravan/Leetcode/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
+| [3766-minimum-operations-to-make-binary-palindrome](https://github.com/SirraShravan/Leetcode/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -362,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/SirraShravan/Leetcode/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SirraShravan/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2540-minimum-common-value](https://github.com/SirraShravan/Leetcode/tree/master/2540-minimum-common-value) |
+| [3766-minimum-operations-to-make-binary-palindrome](https://github.com/SirraShravan/Leetcode/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 ## Interactive
 |  |
 | ------- |
