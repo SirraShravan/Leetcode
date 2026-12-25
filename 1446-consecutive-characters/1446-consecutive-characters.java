@@ -1,17 +1,23 @@
 class Solution {
     public int maxPower(String s) {
         int n=s.length();
-        int[] power=new int[n];
-        Arrays.fill(power,1);
-        for(int i=1;i<n;i++){
-            if(s.charAt(i)==s.charAt(i-1)){
-                power[i]=power[i-1]+1;
-            }else{
-                continue;
+        int maxFreq=-1;
+        char[]arr = s.toCharArray();
+        int i=0,j=0;
+        while(j<n){
+            if(arr[i]==arr[j])j++;
+            else{
+                int freq=j-i;
+                if(freq>maxFreq){
+                    maxFreq=freq;
+                }
+                i=j;
             }
         }
-        Arrays.sort(power);
-        return power[n-1];
-        
+         int freq=j-i;
+                if(freq>maxFreq){
+                    maxFreq=freq;
+                }
+                return maxFreq;
     }
 }
