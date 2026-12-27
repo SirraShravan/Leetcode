@@ -284,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/SirraShravan/Leetcode/tree/main/0584-find-customer-referee/) | Easy |
 | [0607-sales-person](https://github.com/SirraShravan/Leetcode/tree/master/0607-sales-person) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/SirraShravan/Leetcode/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+| [1193-monthly-transactions-i](https://github.com/SirraShravan/Leetcode/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/SirraShravan/Leetcode/tree/master/1327-list-the-products-ordered-in-a-period) |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
